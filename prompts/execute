@@ -1,0 +1,2 @@
+Implement the task and run tests. Use only the Python standard library in solution.py. Preserve the public tests.
+Run public tests with python -m pytest.

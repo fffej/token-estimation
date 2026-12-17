@@ -1,0 +1,1 @@
+Implement solve(x) in solution.py. Rectangular list of strings S start E exit # wall . floor. Return shortest orthogonal step count allowing removal of at most one wall, -1 if impossible. Inputs are valid unless specified.

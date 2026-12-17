@@ -1,0 +1,1 @@
+Implement solve(x) in solution.py. Expand nested positive decimal repeats like 2[a3[b]] with lowercase letters. Return None on invalid syntax including unmatched brackets or digits without groups. Empty groups valid. Expanded length <=1000. Inputs are valid unless specified.

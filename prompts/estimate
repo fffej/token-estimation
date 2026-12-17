@@ -1,0 +1,1 @@
+Predict your own total token usage for a fresh Codex session solving this task at medium effort. Count cumulative input (including cached), reasoning and visible output across all calls including tool interactions, testing and corrections. Inspect only, do not implement. Return JSON with positive integer p10, p50 (median), p90 percentiles and reasoning explaining uncertainty.

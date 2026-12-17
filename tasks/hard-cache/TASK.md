@@ -1,0 +1,1 @@
+Implement solve(x) in solution.py. Given (capacity,requests) simulate initially empty LRU cache with integer keys. Each request inserts or refreshes. Return (miss count, keys oldest first). Inputs are valid unless specified.

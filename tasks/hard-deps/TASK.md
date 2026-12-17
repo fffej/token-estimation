@@ -1,0 +1,1 @@
+Implement solve(x) in solution.py. Given mapping of names to prerequisites include implicit nodes and return topological order always choosing lexically smallest ready node. Return None on cycles. Inputs are valid unless specified.

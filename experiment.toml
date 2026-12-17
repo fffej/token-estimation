@@ -1,0 +1,5 @@
+models=["gpt-6-luna","gpt-6.1-terra","gpt-6.2-sol"]
+seed=7103
+repeats=3
+estimate_seconds=300
+execute_seconds=1800

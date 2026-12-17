@@ -1,0 +1,1 @@
+Implement solve(x) in solution.py. Process strings set key value, del key (ignore missing), begin, commit, rollback. Each begin snapshots state, commit keeps changes, rollback restores innermost snapshot. Ignore unmatched commands. Discard uncommitted changes at end. Return string dictionary. Inputs are valid unless specified.

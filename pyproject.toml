@@ -1,0 +1,13 @@
+[project]
+name="token-estimation"
+version="0.1.0"
+requires-python=">=3.12"
+dependencies=["pytest"]
+[project.scripts]
+token-estimation="token_estimation:main"
+[build-system]
+requires=["setuptools>=65"]
+build-backend="setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths=["tests"]

@@ -1,0 +1,1 @@
+Implement solve(x) in solution.py. Given (text,word list) return fewest words concatenating to text, ties by lexicographically smallest list. Ignore empty words. None if impossible. Inputs are valid unless specified.
